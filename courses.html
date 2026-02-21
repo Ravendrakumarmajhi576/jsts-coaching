@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSTC Courses</title>
+    <link rel="stylesheet" href="courses.css">
+</head>
+
+<body>
+
+   
+
+    <section class="hero">
+        <h1>Explore Our IT Courses</h1>
+        <p>Online & Offline | 6 Months Training Program | 100% Placement Assistance</p>
+    </section>
+
+    <section class="courses">
+
+        <!-- 10 Course Cards -->
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f">
+            <h3>Full Stack Development</h3>
+            <p>Duration: 6 Months</p>
+            <p>Online: ₹35,000 | Offline: ₹45,000</p>
+            <button onclick="openModal('Full Stack Development')">Enroll Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72">
+            <h3>Python Full Stack</h3>
+            <p>Duration: 6 Months</p>
+            <p>Online: ₹30,000 | Offline: ₹40,000</p>
+            <button onclick="openModal('Python Full Stack')">Enroll Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c">
+            <h3>Data Science & AI</h3>
+            <p>Duration: 6 Months</p>
+            <p>Online: ₹30,000 | Offline: ₹40,000</p>
+            <button onclick="openModal('Data Science & AI')">Enroll Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+            <h3>Android Development</h3>
+            <p>Duration: 4 Months</p>
+            <p>Online: ₹25,000 | Offline: ₹35,000</p>
+            <button onclick="openModal('Android Development')">Enroll Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d">
+            <h3>UI/UX Design</h3>
+            <p>Duration: 6 Months</p>
+            <p>Online: ₹30,000 | Offline: ₹40,000</p>
+            <button onclick="openModal('UI/UX Design')">Enroll Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1531498860502-7c67cf02f657">
+            <h3>Digital Marketing</h3>
+            <p>Duration: 5 Months</p>
+            <p>Online: ₹20,000 | Offline: ₹30,000</p>
+            <button onclick="openModal('Digital Marketing')">Enroll Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd">
+            <h3>Java Development</h3>
+            <p>Duration: 6 Months</p>
+            <p>Online: ₹28,000 | Offline: ₹38,000</p>
+            <button onclick="openModal('Java Development')">Enroll Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f">
+            <h3>Web Designing</h3>
+            <p>Duration: 4 Months</p>
+            <p>Online: ₹22,000 | Offline: ₹32,000</p>
+            <button onclick="openModal('Web Designing')">Enroll Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+            <h3>Cyber Security</h3>
+            <p>Duration: 6 Months</p>
+            <p>Online: ₹40,000 | Offline: ₹50,000</p>
+            <button onclick="openModal('Cyber Security')">Enroll Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c">
+            <h3>Machine Learning</h3>
+            <p>Duration: 6 Months</p>
+            <p>Online: ₹35,000 | Offline: ₹45,000</p>
+            <button onclick="openModal('Machine Learning')">Enroll Now</button>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 JSTC - Java & Python Training Centre. All Rights Reserved.
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="enrollModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Enroll Now</h2>
+
+            <form onsubmit="submitForm(event)">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Mobile Number" required>
+                <input type="text" id="courseName" readonly>
+                <button type="submit" class="submit-btn">Submit</button>
+                <div class="success" id="successMsg"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="courses.js"></script>
+</body>
+
+</html>
